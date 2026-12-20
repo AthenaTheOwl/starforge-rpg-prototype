@@ -23,6 +23,12 @@ future iteration. Unreleased later-act material stays sealed.
 
 ## Try it
 
+Download and extract the [project ZIP](https://github.com/AthenaTheOwl/starforge-rpg-prototype/archive/refs/heads/main.zip). In Godot’s Project Manager, choose **Import** and select the folder containing [project.godot](project.godot). The project targets Godot 4.6. The [native verification notes](docs/native-verification-2026-10-19.md) name the tested 4.7.2 build. Open the project and press **F5** to start the game from its title screen. Choose **New Game**.
+
+To see how the opening fight is built before installing Godot, open the [tutorial encounter](data/encounters/act1_tutorial.json) and the [location graph](data/act1_location_graph.json). The graph gives Site K-9 direct exits to the Extraction Wing and West Corridor.
+
+## Inspect the world
+
 Godot isn't required to inspect the world. The playtest audit walks the data and
 reports what it found:
 
@@ -47,10 +53,10 @@ Dead-letter / balance queue:
 ...
 ```
 
-Five of nineteen locations are reachable from the opening. The other fourteen are
-behind story unlocks, which the audit flags as a dead-letter queue rather than
-trusting — a one-way door into a room you can't leave is a bug or a plot point, and
-the tool makes you say which.
+The location graph connects Site K-9 to four other locations: the Extraction Wing,
+West Corridor, Mine Tunnels and Anomaly Chamber. Together they account for five
+of the nineteen location records. The audit flags the other fourteen for a
+story-unlock check. A location record alone cannot establish that a player reaches it.
 
 ## Validate without Godot
 
