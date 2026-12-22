@@ -82,7 +82,7 @@ func _on_combat_ended(_result) -> void:
 ### RETREAT (Recovery)
 - **Effect**: -50% damage taken, no damage dealt, +10% HP/turn healing
 - **Use Case**: When Team B is critically injured and needs to recover
-- **Emergency mode** when survival is paramount
+- **Emergency mode** when survival comes first
 
 ## Combat Flow
 

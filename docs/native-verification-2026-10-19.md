@@ -1,4 +1,4 @@
-# Native verification — October 19, 2026
+# Native verification: October 19, 2026
 
 ## Exercised behavior
 
@@ -83,7 +83,7 @@ have no implemented state mapping. Existing location, balance and UI TODO queues
 remain visible. The Linux CI asset SHA256 is
 `cadd3204e728a35d3f13adb7fd0d7902636b79f6b95c40c265eb73b6c35329e4`.
 
-## Correction — October 19, 2026, later review
+## Correction: October 19, 2026, later review
 
 This section was added after the record above. The review first edited three
 passages above in place; they have been restored to their original wording, and

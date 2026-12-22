@@ -1,4 +1,4 @@
-# Verification scope — October 19, 2026
+# Verification scope: October 19, 2026
 
 The full native release command ran with official portable Godot 4.7.2. It passed
 Python tests, project validation, route/dead-letter and balance checks, clean
@@ -32,7 +32,7 @@ the class cache, verifies every source GUT method against JUnit, and removes
 `.godot/` after the run. Native steps have 180-second timeouts. Static-only runs
 remain useful and explicitly print that engine checks were skipped.
 
-## Correction — October 19, 2026, later review
+## Correction: October 19, 2026, later review
 
 Authored callbacks are now rendered only in flag states a scene walk reaches,
 not with a false flag; see the correction in the
