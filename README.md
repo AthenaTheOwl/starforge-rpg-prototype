@@ -138,12 +138,12 @@ runtime logs and caches.
 
 ## How it connects
 
-Part of the Starforge cluster — one serial, several playable shapes:
+Part of the Starforge cluster: one serial, several playable shapes:
 
-- [starforge-narrative-tools](https://github.com/AthenaTheOwl/starforge-narrative-tools) — the public Act 1 corpus plus conversion and validation tooling.
-- [starforge-renpy-demo](https://github.com/AthenaTheOwl/starforge-renpy-demo) — Act 1 as a Ren'Py narrative demo.
-- [starforge-twine-demo](https://github.com/AthenaTheOwl/starforge-twine-demo) — the same Act 1 as a single-HTML Twine/SugarCube demo.
-- [starforge-choicescript-demo](https://github.com/AthenaTheOwl/starforge-choicescript-demo) — a stat-forward ChoiceScript demo.
+- [starforge-narrative-tools](https://github.com/AthenaTheOwl/starforge-narrative-tools): the public Act 1 corpus plus conversion and validation tooling.
+- [starforge-renpy-demo](https://github.com/AthenaTheOwl/starforge-renpy-demo): Act 1 as a Ren'Py narrative demo.
+- [starforge-twine-demo](https://github.com/AthenaTheOwl/starforge-twine-demo): the same Act 1 as a single-HTML Twine/SugarCube demo.
+- [starforge-choicescript-demo](https://github.com/AthenaTheOwl/starforge-choicescript-demo): a stat-forward ChoiceScript demo.
 
 This repo is the heaviest of the four: the others tell Act 1, this one makes you
 fight through it.

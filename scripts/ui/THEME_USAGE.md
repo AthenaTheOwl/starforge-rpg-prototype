@@ -1,4 +1,4 @@
-# UI Theme & Polish — Usage Guide
+# UI Theme & Polish: Usage Guide
 
 This document explains how to use the theme system and UI components for Starforge Canticles.
 
